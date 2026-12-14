@@ -1,9 +1,9 @@
 import { ConflictException, Injectable, NotFoundException } from "@nestjs/common";
 import { InjectModel } from "@nestjs/mongoose";
 import { Model } from "mongoose";
-import { Community } from "./schemas/community.schema";
-import { Membership } from "./schemas/membership.schema";
-import { CreateCommunityDto } from "./dto/create-community.dto";
+import { Community } from "./schemas/community.schema.js";
+import { Membership } from "./schemas/membership.schema.js";
+import { CreateCommunityDto } from "./dto/create-community.dto.js";
 
 @Injectable()
 export class CommunitiesService {

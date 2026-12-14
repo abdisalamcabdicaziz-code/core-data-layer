@@ -1,8 +1,8 @@
 import { Body, Controller, Get, Param, Post, Query } from "@nestjs/common";
-import { CommunitiesService } from "./communities.service";
-import { CreateCommunityDto } from "./dto/create-community.dto";
-import { JoinCommunityDto } from "./dto/join-community.dto";
-import { ParseObjectIdPipe } from "../common/parse-object-id.pipe";
+import { CommunitiesService } from "./communities.service.js";
+import { CreateCommunityDto } from "./dto/create-community.dto.js";
+import { JoinCommunityDto } from "./dto/join-community.dto.js";
+import { ParseObjectIdPipe } from "../common/parse-object-id.pipe.js";
 
 @Controller("communities")
 export class CommunitiesController {

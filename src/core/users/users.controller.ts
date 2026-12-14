@@ -1,6 +1,6 @@
 import { Body, Controller, Get, Param, Post } from "@nestjs/common";
-import { UsersService } from "./users.service";
-import { ParseObjectIdPipe } from "../common/parse-object-id.pipe";
+import { UsersService } from "./users.service.js";
+import { ParseObjectIdPipe } from "../common/parse-object-id.pipe.js";
 
 @Controller("users")
 export class UsersController {
